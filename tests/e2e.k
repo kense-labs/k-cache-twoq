@@ -13,5 +13,10 @@ fn main() {
     let bad = cache_twoq::promote_key(q, 0);
     assert(!bad.ok && bad.rc == 1);
     assert(cache_twoq::twoq_diagnostic(bad.rc) == "invalid key or 2Q queue capacities");
+    // edge coverage
+    let hit_am = cache_twoq::promote_key(q, 10);
+    assert(hit_am.ok && hit_am.hit && hit_am.target_queue == 2);
+    let hit_in = cache_twoq::promote_key(q, 20);
+    assert(hit_in.ok && hit_in.hit && hit_in.target_queue == 1);
     print("E2E OK");
 }
