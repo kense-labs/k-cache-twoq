@@ -1,4 +1,4 @@
-namespace core;
+namespace cache_twoq_core;
 
 import std;
 
