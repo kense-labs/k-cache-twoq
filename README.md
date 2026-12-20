@@ -1,6 +1,6 @@
 # k-cache-twoq
 
-K0689 · 双队列淘汰 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0689 · 双队列淘汰 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 2Q 双队列缓存晋升引擎，首次访问进入 A1in 试用队列，幽灵队列 A1out 再次命中晋升至热队列 Am，严格维持有界容量。
 
@@ -11,7 +11,7 @@ K0689 · 双队列淘汰 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import cache_twoq;`：
 
 ```sh
-k add kense-labs/k-cache-twoq --version "^0.1.0"
+k add kense-labs/k-cache-twoq --version "^0.1.1"
 k lock
 k audit
 ```
